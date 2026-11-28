@@ -69,7 +69,7 @@ export const GET = handle(async () => {
 
   // Plain-language summary for the home dashboard.
   const live = rows.filter((r) => r.status !== "resolved" && ["active", "in_progress"].includes(deriveState(r, now)));
-  const overdue = live.filter((r) => now > r.createdAt + CATEGORY_MAP[r.category].slaHours * 3600_000).length;
+  const overdue = live.filter((r) => !r.sourceUrl && now > r.createdAt + CATEGORY_MAP[r.category].slaHours * 3600_000).length;
   const recent = rows.filter((r) => r.createdAt > now - 30 * 86400_000);
   const fixRate30 = recent.length ? recent.filter((r) => r.status === "resolved").length / recent.length : 1;
   const penalty = live.reduce((s, r) => s + [0, 1, 3, 5][r.severity], 0) + overdue * 1.5;

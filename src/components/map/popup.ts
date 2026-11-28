@@ -9,7 +9,7 @@ export type PopupCtx = {
   sev: (n: number) => string;
   timeAgo: (ms: number) => string;
   duration: (ms: number) => string;
-  t: (key: "pop.by" | "pop.open" | "pop.confirm" | "rd.dueIn" | "rd.overdue", vars?: Record<string, string | number>) => string;
+  t: (key: "pop.by" | "pop.open" | "pop.confirm" | "pop.source" | "pop.approx" | "rd.dueIn" | "rd.overdue", vars?: Record<string, string | number>) => string;
   dept: (r: Report) => { name: string; phone: string } | null;
 };
 
@@ -55,14 +55,21 @@ export function buildPopup(r: Report, ctx: PopupCtx): HTMLElement {
   else pills.append(el("span", "ss-pop-pill is-soft", ctx.sev(r.severity)));
   body.append(pills);
 
-  if (r.status !== "resolved") {
+  const sourced = !!r.sourceUrl;
+  if (r.status !== "resolved" && !sourced) {
     const due = r.createdAt + c.slaHours * 3600_000 - Date.now();
     body.append(
       el("p", `ss-pop-row ${due < 0 ? "is-late" : ""}`, due < 0 ? `⏱ ${ctx.t("rd.overdue", { t: ctx.duration(-due) })}` : `⏱ ${ctx.t("rd.dueIn", { t: ctx.duration(due) })}`),
     );
   }
-  body.append(el("p", "ss-pop-row", `👤 ${ctx.t("pop.by", { name: r.reporterName ?? "Neighbour" })} · ${ctx.timeAgo(r.createdAt)}`));
+  if (sourced) {
+    // Reported publicly (news / official list), not by a resident: say where it came from.
+    body.append(el("p", "ss-pop-row is-dept", `📰 ${ctx.t("pop.source", { name: r.sourceName })} · ${ctx.timeAgo(r.createdAt)}`));
+  } else {
+    body.append(el("p", "ss-pop-row", `👤 ${ctx.t("pop.by", { name: r.reporterName ?? "Neighbour" })} · ${ctx.timeAgo(r.createdAt)}`));
+  }
   if (r.address || r.locality) body.append(el("p", "ss-pop-row", `📍 ${[r.address, r.locality].filter(Boolean).join(", ")}`));
+  if (sourced) body.append(el("p", "ss-pop-row", `ℹ️ ${ctx.t("pop.approx")}`));
   body.append(el("p", "ss-pop-row", `👥 ${ctx.t("pop.confirm", { n: r.confirms, m: r.denies })}`));
   const d = ctx.dept(r);
   if (d) body.append(el("p", "ss-pop-row is-dept", `🏛 ${d.name}${d.phone ? ` · ${d.phone}` : ""}`));

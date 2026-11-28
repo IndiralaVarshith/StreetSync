@@ -16,6 +16,9 @@ export interface Report {
   state: DerivedState;
   photoId: string | null;
   afterPhotoId: string | null;
+  /** Set when the problem comes from a public source (news / official list), not a resident. */
+  sourceName: string;
+  sourceUrl: string;
   feeder: string | null;
   userId: string;
   upvotes: number;

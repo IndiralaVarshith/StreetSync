@@ -25,7 +25,7 @@ export const GET = handle(async () => {
     .filter((r) => r.status !== "resolved")
     .map((r) => {
       const dueAt = r.createdAt + CATEGORY_MAP[r.category].slaHours * 3600_000;
-      const overdue = now > dueAt;
+      const overdue = !r.sourceUrl && now > dueAt;
       const urgency = Math.round(
         r.severity * 20 + Math.min(r.confirms + r.upvotes, 15) * 3 + (overdue ? 25 + Math.min((now - dueAt) / 3600_000, 48) / 2 : 0) - r.denies * 5,
       );

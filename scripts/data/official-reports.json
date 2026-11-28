@@ -1,0 +1,191 @@
+{
+  "_about": "Real, publicly reported civic problems in Hyderabad, from named news/official sources. Locations were geocoded from the place names with OpenStreetMap Nominatim and are APPROXIMATE (neighbourhood level). Descriptions are our own summaries. Only places a source explicitly ties to the problem are included; one named spot ('Biodiversity' junction) was left out because it could not be located reliably.",
+  "sources": {
+    "tt-2026-08-08": {
+      "name": "Telangana Today, 8 Aug 2026",
+      "url": "https://telanganatoday.com/heavy-monsoon-rains-nearly-1000-waterlogging-hotspots-trouble-hyderabad-commuters",
+      "date": "2026-08-08T17:05:00+05:30"
+    },
+    "siasat-2026-01": {
+      "name": "Siasat, Jan 2026",
+      "url": "https://www.siasat.com/hyderabad-after-puranapul-clashes-residents-flag-dark-stretch-on-nh-44-3327713/",
+      "date": "2026-01-18T02:08:00+05:30"
+    },
+    "tt-2026-08-31": {
+      "name": "Telangana Today, 31 Aug 2026",
+      "url": "https://telanganatoday.com/hyderabad-silt-poor-lighting-raise-safety-concerns-on-barkas-pahadi-shareef-road",
+      "date": "2026-08-31T14:01:00+05:30"
+    }
+  },
+  "reports": [
+    {
+      "key": "flood-iiit-junction",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 3,
+      "source": "tt-2026-08-08",
+      "lat": 17.4452,
+      "lng": 78.3484,
+      "locality": "Gachibowli",
+      "address": "IIIT Junction (approx.)",
+      "title": "Waterlogging at IIIT Junction",
+      "description": "Named among the critical waterlogging stretches on the IT corridor during the 2026 monsoon. Standing water at intersections hides deep potholes."
+    },
+    {
+      "key": "flood-gachibowli",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.44362,
+      "lng": 78.35196,
+      "locality": "Gachibowli",
+      "address": "Gachibowli (approx.)",
+      "title": "Waterlogging hotspot: Gachibowli",
+      "description": "Named among the critical waterlogging stretches on the IT corridor during the 2026 monsoon, where standing water hides potholes."
+    },
+    {
+      "key": "flood-madhapur",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.44089,
+      "lng": 78.39163,
+      "locality": "Madhapur",
+      "address": "Madhapur (approx.)",
+      "title": "Waterlogging hotspot: Madhapur",
+      "description": "Named among the critical waterlogging stretches on the IT corridor during the 2026 monsoon, where standing water hides potholes."
+    },
+    {
+      "key": "flood-miyapur",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.49816,
+      "lng": 78.35676,
+      "locality": "Miyapur",
+      "address": "Miyapur (approx.)",
+      "title": "Waterlogging hotspot: Miyapur",
+      "description": "Named among the critical waterlogging stretches in the Cyberabad area during the 2026 monsoon."
+    },
+    {
+      "key": "flood-lingampally",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.48818,
+      "lng": 78.31611,
+      "locality": "Lingampally",
+      "address": "Lingampally (approx.)",
+      "title": "Waterlogging hotspot: Lingampally",
+      "description": "Named among the critical waterlogging stretches in the Cyberabad area during the 2026 monsoon."
+    },
+    {
+      "key": "flood-malkajgiri",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.45118,
+      "lng": 78.5369,
+      "locality": "Malkajgiri",
+      "address": "Malkajgiri (approx.)",
+      "title": "Flooded bottleneck: Malkajgiri",
+      "description": "Reported as a flooded bottleneck on a key stretch in the Malkajgiri area during the 2026 monsoon."
+    },
+    {
+      "key": "flood-anandbagh",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.45865,
+      "lng": 78.53816,
+      "locality": "Malkajgiri",
+      "address": "Anandbagh Main Road (approx.)",
+      "title": "Flooded bottleneck: Anandbagh",
+      "description": "Reported as a flooded bottleneck on a key stretch in the Malkajgiri area during the 2026 monsoon."
+    },
+    {
+      "key": "flood-safilguda",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.46162,
+      "lng": 78.53312,
+      "locality": "Neredmet",
+      "address": "Safilguda (approx.)",
+      "title": "Flooded bottleneck: Safilguda",
+      "description": "Reported as a flooded bottleneck on a key stretch in the Malkajgiri area during the 2026 monsoon."
+    },
+    {
+      "key": "flood-uppal",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.40251,
+      "lng": 78.56126,
+      "locality": "Uppal",
+      "address": "Uppal (approx.)",
+      "title": "Flooded bottleneck: Uppal",
+      "description": "Reported as a flooded bottleneck on a key stretch during the 2026 monsoon."
+    },
+    {
+      "key": "flood-lb-nagar",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.34981,
+      "lng": 78.54789,
+      "locality": "LB Nagar",
+      "address": "L. B. Nagar (approx.)",
+      "title": "Flooded bottleneck: LB Nagar",
+      "description": "Reported as a flooded bottleneck on a key stretch during the 2026 monsoon."
+    },
+    {
+      "key": "flood-hayathnagar",
+      "category": "flood",
+      "subtype": "waterlogging",
+      "severity": 2,
+      "source": "tt-2026-08-08",
+      "lat": 17.32811,
+      "lng": 78.60454,
+      "locality": "Hayathnagar",
+      "address": "Hayathnagar (approx.)",
+      "title": "Flooded bottleneck: Hayathnagar",
+      "description": "Reported as a flooded bottleneck on a key stretch during the 2026 monsoon."
+    },
+    {
+      "key": "dark-nh44-puranapul",
+      "category": "streetlight",
+      "subtype": "dark_stretch",
+      "severity": 3,
+      "source": "siasat-2026-01",
+      "lat": 17.36668,
+      "lng": 78.45929,
+      "locality": "Puranapul",
+      "address": "NH-44, Puranapul Darwaza stretch (approx.)",
+      "title": "Dark half-km stretch on NH-44 at Puranapul",
+      "description": "Residents report a roughly half-kilometre stretch of NH-44 from Puranapul Darwaza is poorly lit, and that women avoid the bus stop near the government school at night. They say lights have been vandalised and not replaced."
+    },
+    {
+      "key": "dark-barkas-pahadishareef",
+      "category": "streetlight",
+      "subtype": "dark_stretch",
+      "severity": 3,
+      "source": "tt-2026-08-31",
+      "lat": 17.2916,
+      "lng": 78.474,
+      "locality": "Barkas",
+      "address": "Barkas–Pahadi Shareef Road (approx. midpoint)",
+      "title": "Poor lighting at curves on Barkas–Pahadi Shareef Road",
+      "description": "Residents report inadequate lighting at sharp curves and junctions, plus silt on the carriageway that makes two-wheelers skid. The road is under GHMC."
+    }
+  ]
+}

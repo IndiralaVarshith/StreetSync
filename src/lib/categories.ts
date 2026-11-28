@@ -138,11 +138,13 @@ export function deriveState(r: {
   confirms: number;
   denies: number;
   lastActivityAt: number;
+  sourceUrl?: string;
 }, now = Date.now()): DerivedState {
   if (r.status === "resolved") return "resolved";
   if (r.denies >= 2 && r.denies > r.confirms + 1) return "disputed";
   const ttl = CATEGORY_MAP[r.category]?.staleAfterHours;
-  if (ttl && now - r.lastActivityAt > ttl * 3600_000) return "stale";
+  // Problems from a public source stay on the map until neighbours say they're gone or they're fixed.
+  if (ttl && !r.sourceUrl && now - r.lastActivityAt > ttl * 3600_000) return "stale";
   if (r.status === "in_progress") return "in_progress";
   return "active";
 }

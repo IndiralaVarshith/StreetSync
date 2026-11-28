@@ -144,13 +144,23 @@ export default function ReportPage({ params }: { params: Promise<{ id: string }>
                   <StateBadge state={r.state} big />
                   <SeverityBadge severity={r.severity} />
                   <span>
-                    {t("c.by", { name: data.reporterName })} · {timeAgo(r.createdAt)}
+                    {r.sourceUrl ? `📰 ${t("pop.source", { name: r.sourceName })}` : t("c.by", { name: data.reporterName })} · {timeAgo(r.createdAt)}
                   </span>
                 </div>
               </div>
             </div>
+            {/* Problems from a public source: say where it came from, no fix deadline */}
+            {r.sourceUrl && (
+              <div className="mt-4 rounded-2xl bg-sky-50 p-3 text-sm text-sky-950">
+                <p className="font-bold">📰 {t("rd.sourceTitle")}</p>
+                <p className="mt-1 leading-relaxed text-sky-900/80">{t("rd.sourceD")}</p>
+                <a href={r.sourceUrl} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1 font-semibold text-sky-700 underline">
+                  {t("rd.readSource")}: {r.sourceName} <ExternalLink size={13} />
+                </a>
+              </div>
+            )}
             {/* Deadline bar: easy to read for anyone */}
-            {!resolved && (
+            {!resolved && !r.sourceUrl && (
               <div className={`mt-4 rounded-2xl p-3 text-sm font-semibold ${overdue ? "bg-orange-50 text-orange-800" : "bg-brand-50 text-brand-800"}`}>
                 ⏱ {overdue ? t("rd.overdue", { t: duration(now - data.dueAt) }) : t("rd.dueIn", { t: duration(data.dueAt - now) })}
                 <div className="mt-2 h-2 overflow-hidden rounded-full bg-surface">

@@ -37,6 +37,10 @@ export const reports = sqliteTable(
     hidden: integer("hidden", { mode: "boolean" }).notNull().default(false),
     photoId: text("photo_id"),
     afterPhotoId: text("after_photo_id"),
+    /** Problems taken from a public source (news / official list) rather than a resident. */
+    sourceKey: text("source_key"),
+    sourceName: text("source_name").notNull().default(""),
+    sourceUrl: text("source_url").notNull().default(""),
     feeder: text("feeder"),
     userId: text("user_id").notNull(),
     upvotes: integer("upvotes").notNull().default(0),

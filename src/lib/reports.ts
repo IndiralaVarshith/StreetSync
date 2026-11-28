@@ -22,6 +22,8 @@ export function toPublic(r: ReportRow) {
     state: deriveState(r),
     photoId: r.photoId,
     afterPhotoId: r.afterPhotoId,
+    sourceName: r.sourceName,
+    sourceUrl: r.sourceUrl,
     feeder: r.feeder,
     userId: r.userId,
     upvotes: r.upvotes,

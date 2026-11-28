@@ -379,6 +379,11 @@ const en = {
   "login.verifyFailed": "That email link is invalid or has expired.",
   "login.show": "Show password",
   "login.hide": "Hide password",
+  "pop.source": "Reported in {name}",
+  "pop.approx": "Location is approximate (from the place name)",
+  "rd.sourceTitle": "Where this comes from",
+  "rd.sourceD": "This problem was reported publicly, not by a StreetSync user. Its location was placed from the name in the report, so it is approximate. Neighbours can confirm it or say it's gone.",
+  "rd.readSource": "Read the original report",
 } as const;
 
 export type DictKey = keyof typeof en;
