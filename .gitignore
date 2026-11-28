@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env*.local
+local.db*
+.DS_Store
+.vercel
+public/maplibre
+.next-build
+
