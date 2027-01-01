@@ -2,7 +2,7 @@
 
 **Greener, safer streets, together.** A hyperlocal civic hub where neighbours report and track flooded roads, dark streets, power cuts, garbage and animals in trouble. Officials get alerted and get their own dashboard. Fixes are proven with before/after photos.
 
-Free to run, no paid APIs and no API keys. Available in **English, हिन्दी, తెలుగు, தமிழ், ಕನ್ನಡ**.
+Free to run, no paid APIs, no API keys. Available in **English, हिन्दी, తెలుగు, தமிழ், ಕನ್ನಡ**.
 
 ## What it solves
 
